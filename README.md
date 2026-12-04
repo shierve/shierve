@@ -4,7 +4,7 @@
 
 ## Hi there 👋
 
-My name is Sergi, and I am a Blockchain, cryptography and Fintech enthusiast. Here you can find some of my personal and public projects, such as:
+My name is Sergi, and I am a Blockchain, cryptography and Fintech enthusiast. Here you can find some of my personal public projects, such as:
 
 - 🔏 [xrpl-kms](https://github.com/shierve/aws-kms-xrp-signing): [2022] NPM library to sign transactions for the XRP Ledger using AWS KMS ( [Technical blog post](https://dev.to/shierve/signing-xrpl-transactions-with-aws-kms-30ao) ).
 - 🗳️ [nem-voting](https://github.com/shierve/nem-voting): [2019] NPM library adding the functionality to vote on the NEM blockchain. Used by the official NEM wallet.
